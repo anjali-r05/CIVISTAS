@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: civitas-ai
+    env: docker
+    plan: free
+    autoDeploy: true
+    healthCheckPath: "/"
+    envVars:
+      - key: PORT
+        value: "8000"
